@@ -185,6 +185,7 @@ header {
     flex-direction: column;
     gap: 12px;
     padding: 15px 10px;
+
 }
 
 header h2 {
@@ -312,13 +313,26 @@ nav a {
     color: white;
     line-height: 1.7;
 }
+#projects {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+#projects h2,
+#projects .projects-intro {
+    width: 100%;
+    text-align: center;
+}
 
 .project-card {
-    width: 90%;
-    max-width: 650px;
-    margin: 40px auto 0;
+    width: calc(50% - 30px);
+    max-width: 500px;
+    margin: 20px 0;
     padding: 20px;
     text-align: center;
+    box-sizing: border-box;
 }
 
 .project-card img {
@@ -377,4 +391,17 @@ nav a {
 /* Contact Section */
 #contact {
     padding-top: 40px;
+}
+
+/* Mobile Project Layout */
+@media (max-width: 768px) {
+    #projects {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .project-card {
+        width: 100%;
+        max-width: 500px;
+    }
 }
